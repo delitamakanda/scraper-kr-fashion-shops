@@ -98,6 +98,7 @@ on each vm
 ```python
 import psutil, shutil, requests
 
+
 def collect_and_send(host_id):
     payload = {
         "host_id": host_id,
